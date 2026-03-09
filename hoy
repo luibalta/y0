@@ -1,0 +1,9 @@
+#EXTM3U 
+#EXTINF:-1, BEINSPORT XTRA Ñ
+https://aegis-cloudfront-1.tubi.video/01f6c149-449b-4248-8bda-2278799205ec/playlist.m3u8
+#EXTINF:-1, EVENTO 
+https://yce5o.envivoslatam.org/espndeportes/tracks-v1a1/mono.m3u8?ip=190.92.67.14&token=9a0508f29db8d13165045ffe48c18bb47ede9525-fa-1773134708-1773080708
+#EXTINF:-1, EVENTO
+https://yce5o.envivoslatam.org/espndeportes/tracks-v1a1/mono.m3u8?ip=190.92.67.14&token=9a0508f29db8d13165045ffe48c18bb47ede9525-fa-1773134708-1773080708
+#EXTINF:-1, EVENTO
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3b7qwiqzk3/out/v1/9f14895badca43e6a716db021dcd0c31/cenc.mpd
